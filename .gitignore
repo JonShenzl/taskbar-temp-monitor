@@ -1,0 +1,10 @@
+# 构建产物
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+*.sys
+
+# 第三方组件：构建与打包需要，随仓库保留
+!lib/PawnIO_setup.exe
