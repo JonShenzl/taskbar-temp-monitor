@@ -94,3 +94,9 @@
 ## 许可
 
 本项目采用自定义非商业许可：自由复制、修改，禁止商业使用；整合或再分发时必须注明出处（作者 Jon.Shen）。详见 [LICENSE](LICENSE)。
+
+## 相关工具
+
+- [世界时钟动态壁纸](https://github.com/JonShenzl/world-clock-wallpaper)
+- [图片格式转换器](https://github.com/JonShenzl/img-convert-to-jpg)
+- [公网IP查询](https://github.com/JonShenzl/public-ip-query)
